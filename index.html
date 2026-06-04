@@ -1,92 +1,75 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Example Website</title>
+    <title>Home Page</title>
 
     <style>
-        /* Page styling */
-        body {
+        body{
             font-family: Arial, sans-serif;
-            background-color: #f0f8ff;
+            background-color: lightblue;
             margin: 0;
-            padding: 0;
         }
 
-        /* Header styling */
-        header {
-            background-color: #4CAF50;
+        header{
+            background-color: navy;
             color: white;
             text-align: center;
             padding: 20px;
-            font-size: 30px;
         }
 
-        /* Container */
-        .container {
+        .container{
             width: 80%;
-            margin: 30px auto;
+            margin: 20px auto;
             background-color: white;
             padding: 20px;
             border-radius: 10px;
-            box-shadow: 0px 0px 10px gray;
+            text-align: center;
         }
 
-        /* Heading */
-        h1 {
-            color: #2196F3;
-            font-family: Georgia, serif;
+        h1{
+            color: navy;
         }
 
-        /* Paragraph */
-        p {
+        p{
             color: #333;
-            font-size: 18px;
-            line-height: 1.6;
         }
 
-        /* Image */
-        img {
-            width: 100%;
-            max-width: 500px;
+        img{
+            width: 400px;
             border-radius: 10px;
-            display: block;
-            margin: 20px auto;
         }
 
-        /* Button */
-        button {
-            background-color: #ff9800;
+        .button{
+            display: inline-block;
+            background-color: green;
             color: white;
-            border: none;
-            padding: 10px 20px;
+            padding: 12px 20px;
+            text-decoration: none;
             border-radius: 5px;
-            cursor: pointer;
+            margin-top: 15px;
         }
 
-        button:hover {
-            background-color: #e68900;
+        .button:hover{
+            background-color: darkgreen;
         }
     </style>
 </head>
 
 <body>
 
-    <header>Hello</header>
+<header>My Website</header>
 
-    <div class="container">
+<div class="container">
+    <h1>Home Page</h1>
 
-        <h1>Big Hello!</h1>
+    <p>Welcome to my website. Click the button below to visit Page 2.</p>
 
-        <p>
-            Welcome to my example website. This paragraph demonstrates
-            text styling, colors, and font changes using CSS.
-        </p>
+    <img src="https://picsum.photos/400/250" alt="Random Image">
 
-        <img src="https://picsum.photos/500/300" alt="Example Image">
+    <br>
 
-        <button>Click Me</button>
-
-    </div>
+    <a href="about.html" class="button">Go to Page 2</a>
+</div>
 
 </body>
 </html>
